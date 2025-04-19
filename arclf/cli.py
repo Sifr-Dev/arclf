@@ -1,11 +1,9 @@
 # arclf prototype entry point (dialect identification).
+import argparse
 import sys
 
 
 def main(argv=None):
-    print("not implemented yet")
-    return 1
-
-
-if __name__ == "__main__":
-    sys.exit(main())
+    parser = argparse.ArgumentParser(prog="arclf")
+    parser.add_argument("--version", action="store_true")
+    args = parser.parse_args(argv)
