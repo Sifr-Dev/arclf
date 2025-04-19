@@ -1,1 +1,0 @@
-"""dialect identification prototype."""
