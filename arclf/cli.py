@@ -1,4 +1,5 @@
 # arclf prototype entry point (dialect identification).
+# prototype entry point for arclf
 import argparse
 import sys
 
