@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arclf"
+version = "0.1.0"
+description = "Arabic dialect identification with a tested normaliser"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["scikit-learn>=1.4"]
+license = { text = "MIT" }
+authors = [{ name = "Mohamed Salahy", email = "Salahy@tutanota.com" }]
+
+[project.scripts]
+arclf = "arclf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
