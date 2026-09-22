@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+src/arclf/__init__.py
+src/arclf/__main__.py
+src/arclf/cli.py
+src/arclf/data.py
+src/arclf/evaluate.py
+src/arclf/model.py
+src/arclf/normalize.py
+src/arclf.egg-info/PKG-INFO
+src/arclf.egg-info/SOURCES.txt
+src/arclf.egg-info/dependency_links.txt
+src/arclf.egg-info/entry_points.txt
+src/arclf.egg-info/requires.txt
+src/arclf.egg-info/top_level.txt
+tests/test_arclf.py
