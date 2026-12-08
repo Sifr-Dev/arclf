@@ -30,3 +30,4 @@ test: n=1013 accuracy=0.782 macro_f1=0.729
 ```
 
 The numbers match `results/metrics.json` from the original training run, so the pipeline is reproducible from a clean environment.
+
