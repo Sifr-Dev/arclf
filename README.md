@@ -76,7 +76,7 @@ Five varieties only, sentence level only, one corpus. Code-switching inside a se
 
 `.github/workflows/ci.yml` installs the package, runs the unit tests, fetches the dataset and checks its checksums, then trains and evaluates on the real test split.
 
-It has not been run on GitHub Actions. I ran the same steps in a clean Ubuntu 24.04 root filesystem under bubblewrap with Python 3.12.3 in a fresh virtual environment: 16 tests OK, the three CSVs fetched from Hugging Face with all three checksums matching, and the training run reproduced the same test numbers (`n=1013 accuracy=0.782 macro_f1=0.729`). The exact commands and the captured output are in [docs/ci-local.md](docs/ci-local.md).
+See [GitHub Actions](https://github.com/Sifr-Dev/arclf/actions/workflows/ci.yml) for CI results. I ran the same steps locally in a clean Ubuntu 24.04 root filesystem under bubblewrap with Python 3.12.3 in a fresh virtual environment: 16 tests OK, the three CSVs fetched from Hugging Face with all three checksums matching, and the training run reproduced the same test numbers (`n=1013 accuracy=0.782 macro_f1=0.729`). The exact commands and the captured output are in [docs/ci-local.md](docs/ci-local.md).
 
 ## Licence
 
