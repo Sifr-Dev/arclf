@@ -70,10 +70,6 @@ cd tests && PYTHONPATH=../src python3 -m unittest discover
 
 16 tests: the normaliser, hand-computed metrics, the data checks, training and saving, and the command line on a toy corpus. A test caught that scikit-learn's SVM gave slightly different scores between runs, so the seed is fixed.
 
-## Limits
-
-Five varieties only, sentence level only, one corpus. Code-switching inside a sentence is not modelled. It is a small, honest baseline, and the next step would be a pretrained Arabic encoder compared on the same split.
-
 ## Continuous integration
 
 `.github/workflows/ci.yml` installs the package, runs the unit tests, fetches the dataset and checks its checksums, then trains and evaluates on the real test split.
