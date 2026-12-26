@@ -1,22 +1,22 @@
-# Verification — 2026-01-01
+# Verification - 2026-01-01
 
 Re-run of the data and headline-result gate on this host.
 
 ## Commands
 
 ```
-python3 -m venv /tmp/opencode/arclf-venv
-/tmp/opencode/arclf-venv/bin/pip install 'scikit-learn>=1.4'   # sklearn 1.9.1, numpy 2.5.5
-cd tests && /tmp/opencode/arclf-venv/bin/python -m unittest discover
+python3 -m venv /tmp/arclf-venv
+/tmp/arclf-venv/bin/pip install 'scikit-learn>=1.4'   # sklearn 1.9.1, numpy 2.5.5
+cd tests && /tmp/arclf-venv/bin/python -m unittest discover
 # Ran 16 tests ... OK
 
-/tmp/opencode/arclf-venv/bin/python scripts/fetch_data.py
+/tmp/arclf-venv/bin/python scripts/fetch_data.py
 cd data && sha256sum -c SHA256SUMS
 # arabic_dialects_dev.csv: OK
 # arabic_dialects_test.csv: OK
 # arabic_dialects_train.csv: OK
 
-/tmp/opencode/arclf-venv/bin/python scripts/run_experiments.py
+/tmp/arclf-venv/bin/python scripts/run_experiments.py
 ```
 
 ## Result (test split, n = 1013)
